@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre los servicios agrícolas de Agroaldea del Rey: recogida de aceituna y almendra, preparación de terrenos y siega.">
+    <link rel="canonical" href="https://jesussanchezjuar-max.github.io/agroaldea-del-rey/actividades/">
+    <title>Servicios Agrícolas - Agroaldea del Rey</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #1b4332;
+        }
+
+        .grid-tarjetas {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .tarjeta {
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(27, 67, 50, 0.1);
+            border: 1px solid rgba(45, 106, 79, 0.1);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(27, 67, 50, 0.18);
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            background-color: #d8f3dc;
+        }
+
+        .tarjeta-contenido {
+            padding: 22px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+
+        .tarjeta h2 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #1b4332;
+        }
+
+        /* Estilo para los tipos de siega (Trigo y Guisantes) */
+        .sub-categorias {
+            display: flex;
+            gap: 10px;
+            margin-top: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .etiqueta {
+            background-color: #e8f5e9;
+            color: #2d6a4f;
+            border: 1px solid #b7e4c7;
+            padding: 5px 14px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="grid-tarjetas">
+
+        <!-- 1. Recogida de aceituna -->
+        <article class="tarjeta">
+            <img src="https://unsplash.com" alt="Recogida de aceituna">
+            <div class="tarjeta-contenido">
+                <h2>Recogida de aceituna</h2>
+            </div>
+        </article>
+
+        <!-- 2. Recogida de almendra -->
+        <article class="tarjeta">
+            <img src="https://unsplash.com" alt="Recogida de almendra">
+            <div class="tarjeta-contenido">
+                <h2>Recogida de almendra</h2>
+            </div>
+        </article>
+
+        <!-- 3. Arar terrenos -->
+        <article class="tarjeta">
+            <img src="https://unsplash.com" alt="Arar terrenos">
+            <div class="tarjeta-contenido">
+                <h2>Arar terrenos</h2>
+            </div>
+        </article>
+
+        <!-- 4. Plantar terrenos -->
+        <article class="tarjeta">
+            <img src="https://unsplash.com" alt="Plantar terrenos">
+            <div class="tarjeta-contenido">
+                <h2>Plantar terrenos</h2>
+            </div>
+        </article>
+
+        <!-- 5. Rular terrenos -->
+        <article class="tarjeta">
+            <img src="https://unsplash.com" alt="Rular terrenos">
+            <div class="tarjeta-contenido">
+                <h2>Rular terrenos</h2>
+            </div>
+        </article>
+
+        <!-- 6. Siega de lo sembrado (con Trigo y Guisantes) -->
+        <article class="tarjeta">
+            <img src="https://unsplash.com" alt="Siega de lo sembrado">
+            <div class="tarjeta-contenido">
+                <h2>Siega de lo sembrado</h2>
+                <div class="sub-categorias">
+                    <span class="etiqueta">Trigo</span>
+                    <span class="etiqueta">Guisantes</span>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+</body>
+</html>

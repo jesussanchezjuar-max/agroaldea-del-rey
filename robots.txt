@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jesussanchezjuar-max.github.io/agroaldea-del-rey/sitemap.xml
