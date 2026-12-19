@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #1b4332;
+}
+
+.grid-tarjetas {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.tarjeta {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(27, 67, 50, 0.1);
+    border: 1px solid rgba(45, 106, 79, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(27, 67, 50, 0.18);
+}
+
+.tarjeta img,
+.tarjeta-sin-imagen {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    background-color: #d8f3dc;
+       aspect-ratio: 8 /10; /* Fuerza a que todas tengan forma rectangular uniforme */
+    object-fit: cover;   /* Llena todo el ancho y alto sin dejar huecos verdes */
+    object-position: center; /* Centra el tractor para que no se corte por un lado */
+}
+
+.tarjeta-contenido {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.tarjeta h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1b4332;
+    letter-spacing: 0.3px;
+}
