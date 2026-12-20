@@ -1,0 +1,274 @@
+/* --- BARRA SUPERIOR ESTILO NIKE --- */
+body {
+    margin: 0;
+    background-color: #ffffff;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.nike-navbar {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nike-nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    min-height: 85px; /* Aumentamos la altura mínima de la barra */
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.nike-logo {
+    height: 110px;
+    width: auto;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* Ajuste para móvil para que no choque con el texto */
+@media (max-width: 550px) {
+    .nike-nav-container {
+        min-height: 65px;
+    }
+
+    .nike-logo {
+        height: 60px; /* Tamaño en móvil */
+    }
+}
+
+
+.nike-logo-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* Centra el texto exactamente en la mitad */
+    font-weight: 900;
+    font-size: 1.25rem;
+    letter-spacing: 1.5px;
+    color: #1b4332;
+    white-space: nowrap;
+}
+
+/* Ajuste para pantallas muy pequeñas (móvil) */
+@media (max-width: 500px) {
+    .nike-logo {
+        height: 36px;
+    }
+
+    .nike-logo-text {
+        font-size: 1rem;
+        letter-spacing: 0.8px;
+    }
+}
+
+
+.nike-logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #111111;
+}
+
+.nike-logo {
+    height: 44px; /* Tamaño del logo estilo Nike */
+    width: auto;
+    object-fit: contain;
+}
+
+.nike-logo-text {
+    font-weight: 900;
+    font-size: 1.15rem;
+    letter-spacing: 1px;
+    color: #1b4332;
+}
+
+.nike-menu {
+    display: flex;
+    gap: 22px;
+}
+
+.nike-menu a {
+    text-decoration: none;
+    color: #111111;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.nike-menu a:hover,
+.nike-menu a.activo {
+    border-bottom: 2px solid #1b4332;
+    color: #1b4332;
+}
+
+/* --- CABECERA PRINCIPAL ESTILO NIKE --- */
+.nike-hero {
+    max-width: 850px;
+    margin: 45px auto 30px auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.nike-kicker {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #2d6a4f;
+    margin-bottom: 8px;
+}
+
+.nike-hero h1 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #111111;
+    margin: 0 0 12px 0;
+    letter-spacing: -1px;
+    line-height: 1.05;
+}
+
+.nike-hero p {
+    font-size: 1.05rem;
+    color: #555555;
+    margin: 0;
+}
+
+/* --- TARJETAS UNA DEBAJO DE LA OTRA --- */
+.nike-catalogo-vertical {
+    max-width: 850px;
+    margin: 0 auto 60px auto;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.nike-producto {
+    display: flex;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #ececec;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nike-producto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(27, 67, 50, 0.12);
+}
+
+.nike-foto-caja {
+    position: relative;
+    width: 320px;
+    min-height: 300px;
+    background-color: #f5f5f5; /* Fondo neutro típico de Nike */
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.nike-foto-caja img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.nike-producto:hover .nike-foto-caja img {
+    transform: scale(1.05);
+}
+
+.nike-etiqueta {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: #ffffff;
+    color: #111111;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+.nike-detalles {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.nike-subtitulo {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #2d6a4f;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nike-detalles h2 {
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: #111111;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+/* Caja con la definición como la de antes */
+.nike-definicion {
+    background-color: #f1f8f4;
+    border: 1px solid #d8f3dc;
+    border-radius: 12px;
+    padding: 15px 18px;
+    margin: 6px 0 10px 0;
+    font-size: 0.98rem;
+    color: #1b4332;
+    line-height: 1.55;
+}
+
+/* Botón negro redondeado estilo Nike */
+.nike-boton {
+    align-self: flex-start;
+    background-color: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    transition: background-color 0.2s ease;
+}
+
+.nike-boton:hover {
+    background-color: #1b4332;
+}
+
+/* Adaptación para móvil */
+@media (max-width: 720px) {
+    .nike-producto {
+        flex-direction: column;
+    }
+
+    .nike-foto-caja {
+        width: 100%;
+        height: 280px;
+    }
+
+    .nike-hero h1 {
+        font-size: 2.1rem;
+    }
+}
