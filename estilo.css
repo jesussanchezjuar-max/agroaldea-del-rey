@@ -26,7 +26,7 @@ padding: 20px;
  display: block;
  color: white;
  text-decoration: none;
- padding: 10px 50px;
+ padding: 12px 20px;
 }
 
 .menu a:hover{
@@ -86,9 +86,8 @@ padding: 20px;
 
 
 @media (max-width: 600px) {
-    .contenedor-nav {
-        justify-content: center;
-        text-align: center;
+    .menu li {
+        display: block;
     }
     .bienvenida h1 {
         font-size: 1.5rem;

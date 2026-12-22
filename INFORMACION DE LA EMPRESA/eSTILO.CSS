@@ -71,3 +71,18 @@ body{
 }
 h1{background-color: rgba(255, 255, 0, 0.689);
 color:#ffffff}
+
+.contenedor-mapa {
+  display: flex;
+  flex-direction: column; /* Pone el título arriba y el mapa abajo */
+  align-items: center;    /* Centra ambos horizontalmente en el medio */
+  text-align: center;
+  margin: 40px auto;      /* Añade espacio arriba y abajo */
+  padding: 0 15px;        /* Evita que toque los bordes en pantallas pequeñas */
+}
+
+.contenedor-mapa iframe {
+  max-width: 100%;        /* Hace que el mapa se adapte al ancho del móvil */
+  border: 0;              /* Quita el borde feo por defecto del iframe */
+  border-radius: 10px;    /* Opcional: redondea las esquinas para que pegue con tus tarjetas */
+}

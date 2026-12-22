@@ -8,34 +8,41 @@
 </head>
 <body>
 
-    <!-- BARRA SUPERIOR IGUAL A LA CAPTURA -->
     <header class="barra-superior">
-        <button class="btn-icono" onclick="history.back()" title="Volver">&#8592;</button>
+        <a class="btn-icono" href="../Nuestra marca/iNDEx.html" title="Volver a ropa de trabajo" aria-label="Volver a ropa de trabajo">&#8592;</a>
 
         <div class="centro-barra">
-            <img src="../logo ag .jpg" alt="Logo" class="logo-barra">
+            <img src="../logo ag .jpg" alt="Logo Agroaldea del Rey" class="logo-barra">
             <span class="nombre-barra">AGROALDEA DEL REY</span>
         </div>
 
         <button class="btn-icono corazon" onclick="darMeGusta(this)" title="Favorito">&#9825;</button>
     </header>
 
-    <!-- CONTENEDOR DE PRODUCTOS -->
     <main class="contenedor-ficha">
 
-        <!-- PRODUCTO 1: CAMISETA -->
         <section class="producto-bloque">
-            <div class="caja-imagen">
-                <img src="../logo ag .jpg" alt="Camiseta Oficial Agroaldea del Rey">
-                <span class="boton-lupa">🔍 Ver grande</span>
+            <div class="caja-imagen caja-imagen--3d">
+                <div class="carrusel-3d">
+                    <div class="camiseta-3d camiseta-3d--verde" onclick="verGrande('camiseta verde.jpg')">
+                        <img src="camiseta verde.jpg" alt="Camiseta Verde Agroaldea del Rey">
+                        <span class="etiqueta-color">Verde</span>
+                    </div>
+                    <div class="camiseta-3d camiseta-3d--azul" onclick="verGrande('camiseta azul.jpg')">
+                        <img src="camiseta azul.jpg" alt="Camiseta Azul Marino Agroaldea del Rey">
+                        <span class="etiqueta-color">Azul marino</span>
+                    </div>
+                    <div class="camiseta-3d camiseta-3d--granate" onclick="verGrande('camiseta granate.jpg')">
+                        <img src="camiseta granate.jpg" alt="Camiseta Granate Agroaldea del Rey">
+                        <span class="etiqueta-color">Granate</span>
+                    </div>
+                </div>
             </div>
 
-            <!-- FRANJA GRIS OSCURA ("Artículo popular") -->
             <div class="franja-gris">
                 Equipación Oficial · Colección 2026
             </div>
 
-            <!-- TEXTOS INFERIORES -->
             <div class="info-inferior">
                 <span class="marca">Agroaldea del Rey</span>
                 <h1>CAMISETA OFICIAL - Equipación de campo - verde/azul marino/granate</h1>
@@ -44,6 +51,14 @@
                 </div>
             </div>
         </section>
+
+    </main>
+
+    <!-- MODAL FOTO GRANDE -->
+    <div id="modalFoto" class="modal-oscuro" onclick="cerrarGrande()">
+        <button type="button" class="cerrar-x" onclick="cerrarGrande()" aria-label="Cerrar">&times;</button>
+        <img id="imgGrande" src="" alt="Vista ampliada" onclick="event.stopPropagation()">
+    </div>
 
     <script>
         function darMeGusta(boton) {

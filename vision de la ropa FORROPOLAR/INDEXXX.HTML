@@ -1,18 +1,18 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forro Polar — Agroaldea del Rey</title>
+    <title>Forro Polar Oficial — Agroaldea del Rey</title>
     <link rel="stylesheet" href="ESTILOSSS.css">
 </head>
 <body>
 
     <header class="barra-superior">
-        <button class="btn-icono" onclick="history.back()" title="Volver">&#8592;</button>
+        <a class="btn-icono" href="../Nuestra marca/iNDEx.html" title="Volver a ropa de trabajo" aria-label="Volver a ropa de trabajo">&#8592;</a>
 
         <div class="centro-barra">
-            <img src="../logo ag .jpg" alt="Logo" class="logo-barra">
+            <img src="logo ag .jpg" alt="Logo" class="logo-barra">
             <span class="nombre-barra">AGROALDEA DEL REY</span>
         </div>
 
@@ -20,29 +20,44 @@
     </header>
 
     <main class="contenedor-ficha">
+
         <section class="producto-bloque">
-            <div class="caja-imagen" onclick="verGrande('../logo ag .jpg')">
-                <img src="../logo ag .jpg" alt="Forro Polar Agroaldea del Rey">
-                <span class="boton-lupa">🔍 Ver grande</span>
+            <div class="caja-imagen caja-imagen--3d">
+                <div class="carrusel-3d">
+                    <div class="camiseta-3d camiseta-3d--verde" onclick="verGrande('forro polar verde.jpg')">
+                        <img src="forro polar verde.jpg" alt="Forro Polar Verde Agroaldea del Rey">
+                        <span class="etiqueta-color">Verde</span>
+                    </div>
+                    <div class="camiseta-3d camiseta-3d--azul" onclick="verGrande('forro polar azul.jpg')">
+                        <img src="forro polar azul.jpg" alt="Forro Polar Azul Marino Agroaldea del Rey">
+                        <span class="etiqueta-color">Azul marino</span>
+                    </div>
+                    <div class="camiseta-3d camiseta-3d--granate" onclick="verGrande('forro polar granate.jpg')">
+                        <img src="forro polar granate.jpg" alt="Forro Polar Granate Agroaldea del Rey">
+                        <span class="etiqueta-color">Granate</span>
+                    </div>
+                </div>
             </div>
 
             <div class="franja-gris">
-                Abrigo Técnico · Campaña Invierno
+                Equipación Oficial · Colección 2026
             </div>
 
             <div class="info-inferior">
                 <span class="marca">Agroaldea del Rey</span>
-                <h1>FORRO POLAR - Abrigo de trabajo - verde/azul marino/granate </h1>
+                <h1>FORRO POLAR OFICIAL - Equipación de campo - verde/azul marino/granate</h1>
                 <div class="caja-texto">
-                    Forro polar cálido de gran abrigo y ligereza, diseñado para proteger del frío y el viento en las mañanas de invierno sin perder comodidad.
+                    Forro polar cálido y resistente en tejido suave con cremallera y cuello alto, pensado para las jornadas de trabajo en el campo durante los meses de frío.
                 </div>
             </div>
         </section>
+
     </main>
 
+    <!-- MODAL FOTO GRANDE -->
     <div id="modalFoto" class="modal-oscuro" onclick="cerrarGrande()">
-        <span class="cerrar-x">&times;</span>
-        <img id="imgGrande" src="" alt="Prenda ampliada">
+        <button type="button" class="cerrar-x" onclick="cerrarGrande()" aria-label="Cerrar">&times;</button>
+        <img id="imgGrande" src="" alt="Vista ampliada" onclick="event.stopPropagation()">
     </div>
 
     <script>
